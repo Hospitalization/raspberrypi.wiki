@@ -7,10 +7,14 @@ sudo rpi-update
 
 sudo apt-get install libao-dev avahi-utils libavahi-compat-libdnssd-dev libva-dev youtube-dl libjpeg8
 
-sudo ln -s /opt/vc/lib/libbrcmEGL.so /opt/vc/lib/libEGL.so 
-sudo ln -s /opt/vc/lib/libbrcmGLESv2.so /opt/vc/lib/libGLESv2.so 
-sudo ln -s /opt/vc/lib/libbrcmOpenVG.so /opt/vc/lib/libOpenVG.so 
+sudo ln -s /opt/vc/lib/libbrcmEGL.so /opt/vc/lib/libEGL.so
+
+sudo ln -s /opt/vc/lib/libbrcmGLESv2.so /opt/vc/lib/libGLESv2.so
+
+sudo ln -s /opt/vc/lib/libbrcmOpenVG.so /opt/vc/lib/libOpenVG.so
+
 sudo ln -s /opt/vc/lib/libbrcmWFC.so /opt/vc/lib/libWFC.so 
+
 
 wget -O rplay-1.0.1-armhf.deb http://www.vmlite.com/rplay/rplay-1.0.1-armhf.deb
 
